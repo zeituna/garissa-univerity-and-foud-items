@@ -1,0 +1,126 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Ali Hassan",
+      "email": "ali@student.gu.ac.ke",
+      "password": "password123",
+      "role": "finder",
+      "avatar": "",
+      "createdAt": "2024-01-10T08:00:00Z",
+      "isActive": true
+    },
+    {
+      "id": "u2",
+      "name": "Fatuma Omar",
+      "email": "fatuma@student.gu.ac.ke",
+      "password": "password123",
+      "role": "seeker",
+      "avatar": "",
+      "createdAt": "2024-01-11T09:00:00Z",
+      "isActive": true
+    },
+    {
+      "id": "u3",
+      "name": "Hassan Abdi",
+      "email": "hassan@student.gu.ac.ke",
+      "password": "password123",
+      "role": "finder",
+      "avatar": "",
+      "createdAt": "2024-01-12T09:00:00Z",
+      "isActive": true
+    },
+    {
+      "id": "388c132b-06d8-462d-8297-d97e3c7fb748",
+      "name": "LEILA AHMED ABDULLAHI",
+      "email": "laila.ahmed.2645@gmail.com",
+      "password": "123456",
+      "role": "finder",
+      "avatar": "",
+      "createdAt": "2026-03-23T11:58:58.929Z",
+      "isActive": true
+    },
+    {
+      "id": "4a282108-8633-4bc3-b95c-be60e29b439f",
+      "name": "mohamed hussein",
+      "email": "mohd@gmail.com",
+      "password": "123456",
+      "role": "seeker",
+      "avatar": "",
+      "createdAt": "2026-03-23T12:07:41.212Z",
+      "isActive": true
+    },
+    {
+      "name": "Laila Ahmed",
+      "email": "laila.ahmed.2645@gmail.com",
+      "regNo": "3r4e",
+      "phone": "0789898989",
+      "password": "123456",
+      "confirmPassword": "123456",
+      "role": "finder",
+      "isActive": true,
+      "createdAt": "2026-03-23T12:22:56.646Z",
+      "updatedAt": "2026-03-23T12:22:56.647Z",
+      "lastLogin": null,
+      "id": "rv264GG"
+    }
+  ],
+  "items": [
+    {
+      "id": "f9b39836-0fd0-445c-8232-19f1bf60c31b",
+      "finderId": "388c132b-06d8-462d-8297-d97e3c7fb748",
+      "title": "iphone 13",
+      "description": "black",
+      "category": "Electronics",
+      "location": "mosque",
+      "image": "https://images.unsplash.com/photo-1635425730507-26c324aadbc5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8aXBob25lJTIwMTMlMjBibGFja3xlbnwwfHwwfHx8MA%3D%3D",
+      "status": "claimed",
+      "createdAt": "2026-03-23T12:00:38.730Z",
+      "updatedAt": "2026-03-23T12:08:21.055Z"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "itemId": "i1",
+      "seekerId": "u2",
+      "message": "I lost my bag near the library on Monday morning. It has my CS textbooks inside.",
+      "status": "pending",
+      "createdAt": "2024-01-13T11:00:00Z",
+      "updatedAt": "2024-01-13T11:00:00Z"
+    },
+    {
+      "id": "c2",
+      "itemId": "i4",
+      "seekerId": "u2",
+      "message": "That is my student ID. My name is Fatuma Omar, student number GU/2021/045.",
+      "status": "approved",
+      "createdAt": "2024-01-11T10:00:00Z",
+      "updatedAt": "2024-01-12T09:00:00Z"
+    },
+    {
+      "id": "ff188c39-71ba-4453-8d9d-e399c2bb0cda",
+      "itemId": "f9b39836-0fd0-445c-8232-19f1bf60c31b",
+      "seekerId": "4a282108-8633-4bc3-b95c-be60e29b439f",
+      "message": "this is my phone i lsot evining at the mosque area",
+      "status": "pending",
+      "createdAt": "2026-03-23T12:08:20.710Z",
+      "updatedAt": "2026-03-23T12:08:20.710Z"
+    }
+  ],
+  "meetings": [
+    {
+      "id": "m1",
+      "claimId": "c2",
+      "itemId": "i4",
+      "finderId": "u3",
+      "seekerId": "u2",
+      "place": "Student Center, Ground Floor",
+      "dateTime": "2024-01-15T14:00:00Z",
+      "status": "done",
+      "createdAt": "2024-01-13T12:00:00Z",
+      "updatedAt": "2024-01-15T15:00:00Z"
+    }
+  ],
+  "notifications": []
+}
