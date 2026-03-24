@@ -70,8 +70,15 @@ export default function Navbar({ scrollToAbout }) {
     <nav className="bg-green-800 text-white shadow-lg sticky top-0 z-50">
       <div className="container mx-auto px-4">
         <div className="flex justify-between items-center h-16">
-          <Link to="/" className="text-xl font-bold">
-            Lost & Found
+          <Link to="/" className="flex items-center gap-3">
+            <div className="h-14 w-14 rounded-full bg-green-900 flex items-center justify-center overflow-hidden">
+              <img
+                src="/images/image.png"
+                alt="Garissa University logo"
+                className="h-full w-full object-cover"
+              />
+            </div>
+            <span className="text-sm md:text-base font-light tracking-widest text-white/90 italic" style={{fontFamily: '"Arial Narrow", Arial, sans-serif'}}>Garissa University Lost and Found Items</span>
           </Link>
 
           <div className="hidden md:flex items-center space-x-6">
@@ -135,9 +142,7 @@ export default function Navbar({ scrollToAbout }) {
             ) : (
               <>
                 <Link to="/login" className="hover:text-green-200">Login</Link>
-                <Link to="/register" className="bg-white text-green-800 px-4 py-2 rounded-lg hover:bg-green-100">
-                  Register
-                </Link>
+                <Link to="/register" className="hover:text-green-200">Register</Link>
                 <Link to="/adminlogin" className="hover:text-green-200">Admin</Link>
               </>
             )}

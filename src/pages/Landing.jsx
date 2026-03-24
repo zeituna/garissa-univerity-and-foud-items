@@ -52,14 +52,14 @@ export default function Landing() {
     {
       icon: Package,
       title: 'Smart Item Reporting',
-      description: 'Quickly post found items with AI-powered categorization and location tagging',
+      description: 'Quickly post found items with categorization and location tagging',
       gradient: 'from-emerald-400 to-teal-500',
       delay: 0.1
     },
     {
       icon: Bell,
       title: 'Smart Notifications',
-      description: 'AI-powered matching alerts when your lost item gets found nearby',
+      description: 'Quick alerts when your lost item gets found nearby',
       gradient: 'from-blue-400 to-cyan-500',
       delay: 0.2
     },
@@ -223,11 +223,11 @@ export default function Landing() {
       
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900">
-        {/* Animated Background */}
+        {/* Hero background covering section */}
         <div className="absolute inset-0 w-full h-full">
-          <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1577563908411-5077b6dc7624?ixlib=rb-4.0.3')] bg-cover bg-center opacity-10"></div>
-          <div className="absolute inset-0 bg-gradient-to-br from-slate-900/90 via-purple-900/80 to-slate-900/90"></div>
-          
+          <div className="absolute inset-0 bg-[url('/images/hero.png')] bg-cover bg-center"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-slate-900/75 via-purple-900/60 to-slate-900/75"></div>
+
           {/* Animated Grid */}
           <div className="absolute inset-0 bg-[linear-gradient(to_right,#4f4f4f2e_1px,transparent_1px),linear-gradient(to_bottom,#4f4f4f2e_1px,transparent_1px)] bg-[size:54px_54px] [mask-image:radial-gradient(ellipse_80%_50%_at_50%_50%,black,transparent)]"></div>
           
@@ -270,7 +270,7 @@ export default function Landing() {
               transition={{ delay: 0.2 }}
             >
               Connect with your community through our intelligent lost and found platform. 
-              AI-powered matching, real-time chat, and secure verification.
+              Real-time chat and secure verification.
             </motion.p>
             
             {!user ? (

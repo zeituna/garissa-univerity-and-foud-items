@@ -19,10 +19,15 @@ export default function FinderPostItem() {
     if (!form.title.trim()) return toast.error('Title is required')
     if (!form.description.trim()) return toast.error('Description is required')
     if (!form.location.trim()) return toast.error('Location is required')
+    if (!user) {
+      toast.error('You must be logged in to post an item.')
+      return
+    }
+
     setLoading(true)
     try {
       await createItem({
-        id: crypto.randomUUID(),
+        id: crypto.randomUUID ? crypto.randomUUID() : `${Date.now()}-${Math.random().toString(36).slice(2)}`,
         finderId: user.id,
         title: form.title.trim(),
         description: form.description.trim(),

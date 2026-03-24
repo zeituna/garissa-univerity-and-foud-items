@@ -22,7 +22,7 @@ export default function FinderPosts() {
     setItems(i.data.filter(x => x.finderId === user.id))
     setClaims(c.data)
   })
-  useEffect(() => { load() }, [])
+  useEffect(() => { if (!user) return; load() }, [user])
 
   const startEdit = item => { setEditItem(item); setForm({ title: item.title, description: item.description, category: item.category, location: item.location, image: item.image || '' }) }
 
